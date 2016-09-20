@@ -23,7 +23,8 @@ The rules are pretty simple. With the LED's we use, we'll have no problem gettin
 * With so many LED's, the board is going to get kind of hot. To help with this, we need to add via to help with the heat dissipation. I would say about 8-10 vias should be fine.    
    
    
-**Brake Light Part**
+
+**Brake Light Parts**  
 LED: http://www.mouser.com/Search/ProductDetail.aspx?R=XPEBRD-L1-0000-00601virtualkey57280000virtualkey941-XPEBRDL10000601   
    
 Resistor: http://www.mouser.com/Search/ProductDetail.aspx?R=35205R6JTvirtualkey20420000virtualkey279-35205R6JT  
