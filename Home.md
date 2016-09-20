@@ -24,4 +24,8 @@ The rules are pretty simple. With the LED's we use, we'll have no problem gettin
   
    
 **Brake Light Part**
-LED: http://www.mouser.com/Search/ProductDetail.aspx?R=XPEBRD-L1-0000-00601virtualkey57280000virtualkey941-XPEBRDL10000601
+LED: http://www.mouser.com/Search/ProductDetail.aspx?R=XPEBRD-L1-0000-00601virtualkey57280000virtualkey941-XPEBRDL10000601   
+   
+Resistor: http://www.mouser.com/Search/ProductDetail.aspx?R=35205R6JTvirtualkey20420000virtualkey279-35205R6JT  
+I am pretty sure the resistor footprint can be found in Eagle's library. They are 2512 resistors.  
+   
