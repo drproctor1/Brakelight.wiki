@@ -22,8 +22,7 @@ The rules are pretty simple. With the LED's we use, we'll have no problem gettin
 * You will need to pull up the data sheet for the LED to find out what its forward voltage is (i.e. the voltage needed for the LED to turn on and operate). You will use this value to calculate what resistance you will need for your brake light, but more on that later.       
 * With so many LED's, the board is going to get kind of hot. To help with this, we need to add via to help with the heat dissipation. I would say about 8-10 vias should be fine.    
    
-   
-
+.   
 **Brake Light Parts**  
 LED: http://www.mouser.com/Search/ProductDetail.aspx?R=XPEBRD-L1-0000-00601virtualkey57280000virtualkey941-XPEBRDL10000601   
    
