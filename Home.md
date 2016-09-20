@@ -14,7 +14,7 @@ T7.4.2   This light must be mounted between the wheel centerline and driver‟s 
 
 The rules are pretty simple. With the LED's we use, we'll have no problem getting them bright enough.   
     
-    
+.    
 **Constructing the Brake Light**   
 * The voltage source will be 12 V.   
 * We will be using 20 surface mount LED's and 4 surface mount Resistors.  
