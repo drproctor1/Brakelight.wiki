@@ -20,12 +20,17 @@ The rules are pretty simple. With the LED's we use, we'll have no problem gettin
 * We will be using 20 surface mount LED's and 4 surface mount Resistors.  
 * There will be 5 LED's in series with with a resistor. We will then have 4 of these LED's and resistor combinations in parallel with each other.   
 * You will need to pull up the data sheet for the LED to find out what its forward voltage is (i.e. the voltage needed for the LED to turn on and operate). You will use this value to calculate what resistance you will need for your brake light, but more on that later.       
-* With so many LED's, the board is going to get kind of hot. To help with this, we need to add via to help with the heat dissipation. I would say about 8-10 vias should be fine.    
+* With so many LED's, the board is going to get kind of hot. To help with this, we need to add via to help with the heat dissipation. I would say about 4-5 vias should be fine.    
    
 .   
 **Brake Light Parts**  
 LED: http://www.mouser.com/Search/ProductDetail.aspx?R=XPEBRD-L1-0000-00601virtualkey57280000virtualkey941-XPEBRDL10000601   
    
 Resistor: http://www.mouser.com/Search/ProductDetail.aspx?R=35205R6JTvirtualkey20420000virtualkey279-35205R6JT  
-I am pretty sure the resistor footprint can be found in Eagle's library. They are 2512 resistors.  
+I am pretty sure the resistor footprint can be found in Eagle's library. They are 2512 resistors.   
+   
+When you have finished your brake light designs, upload them to github on the Brake Light's home page. Make sure you have a silk screen that has the general format:   
+   Formula SAE 2017
+   Chance Proctor
+   Break Light REV 0
    
