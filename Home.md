@@ -30,7 +30,7 @@ Resistor: http://www.mouser.com/Search/ProductDetail.aspx?R=35205R6JTvirtualkey2
 I am pretty sure the resistor footprint can be found in Eagle's library. They are 2512 resistors.   
    
 When you have finished your brake light designs, upload them to github on the Brake Light's home page. Make sure you have a silk screen that has the general format:   
-   Formula SAE 2017
-   Chance Proctor
-   Break Light REV 0
+   Formula SAE 2017  
+   Chance Proctor  
+   Break Light REV 0  
    
