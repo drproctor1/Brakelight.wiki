@@ -1,6 +1,6 @@
 Welcome to the Brakelight wiki!   
     
-Formula SAE Brake Light Guide Lines    
+**Formula SAE Brake Light Guide Lines**    
 **T7.4     Brake Light**    
    
 T7.4.1   The car must be equipped with a red brake light. The brake light itself has to have a black background
@@ -33,4 +33,5 @@ When you have finished your brake light designs, upload them to github on the Br
    Formula SAE 2017  
    Chance Proctor  
    Break Light REV 0  
-   
+     
+It doesn't need to be exactly like this but It does need to be labeled with the team and year, your name, and what it is with a Revision Number.
